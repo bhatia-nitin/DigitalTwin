@@ -1,0 +1,46 @@
+# --- Secrets & local config (NEVER commit) ---
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.tfvars
+*.tfvars.secret
+.aws/
+credentials*
+
+# --- Runtime data: saved chat transcripts may contain personal info ---
+memory/
+
+# --- Python ---
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+
+# --- Node / Next.js ---
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+
+# --- Editor backups / undo files / local settings ---
+*~
+*.un~
+*.swp
+.vscode/
+.idea/
+.DS_Store
+
+# --- Stray files not part of the app ---
+frontend/app/pyproject.toml
+frontend/app/uv.lock
+
+# --- Personal course notes (not part of the project deliverable) ---
+week2/
