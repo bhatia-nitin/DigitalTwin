@@ -1,0 +1,22 @@
+{
+  "full_name": "Nitin Bhatia",
+  "name": "Nitin",
+  "current_role": "Solutions Architect",
+  "location": "Indianapolis",
+  "email": "test@email.com",
+  "linkedin": "https://www.linkedin.com/in/nitin-bhatia1/",
+  "specialties": [
+    "System Design",
+    "AWS",
+    "AI"
+  ],
+  "years_experience": 17,
+  "education": [
+    {
+      "degree": "Bachelor of Technology",
+      "institution": "APJ Abdul Kalam University",
+      "year": "2005"
+    }
+  ]
+}
+

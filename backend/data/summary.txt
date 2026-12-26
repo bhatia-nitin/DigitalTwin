@@ -1,0 +1,9 @@
+I am a Cloud Solutions Architect with 17 years of experience in IT. 
+My expertise includes systems design, cloud architecture and AI. 
+
+Currently, I'm focused on using AI to implement Well Architected Framework for
+cloud applications.
+
+My background includes ERP Administration, relational databases (Oracle, SQL
+Server) and Linux administration.
+
