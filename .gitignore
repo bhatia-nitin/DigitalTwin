@@ -92,3 +92,4 @@ Thumbs.db
 
 # AWS
 .aws/
+twin.code-workspace
